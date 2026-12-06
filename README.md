@@ -1,3 +1,3 @@
 - 👋 Hi, I’m Darty
 - 👀 I’m interested in programming
-- 🌱 I’m currently learning Python, JavaScript, Dart, c++, css, java
+- 🌱 I’m currently using Rust/Python/Zig and more
